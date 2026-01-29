@@ -1,0 +1,60 @@
+/* Write your CSS here */
+/* Write your CSS here */
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+.app-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  max-height: 100vh;
+}
+.google-logo {
+  width: 30%;
+  margin: 40px;
+}
+.input-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 60%;
+  max-width: 800px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 1px 1px 10px 1px #bfbfbf;
+  padding: 10px;
+}
+.search-input-container {
+  display: flex;
+  min-width: 100%;
+}
+.search-icon {
+  width: 24px;
+  height: 24px;
+}
+.input {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  padding: 0 0 0 10px;
+  color: #64748b;
+  font-size: 18px;
+  font-family: 'Roboto';
+  cursor: pointer;
+  min-width: 92%;
+}
+.Suggestion-list {
+  padding: 0;
+  width: 100%;
+  margin: 10px 0;
+}
+@media screen and (max-width: 768px) {
+  .google-logo {
+    width: 40%;
+  }
+  .input-container {
+    width: 80%;
+  }
+}
